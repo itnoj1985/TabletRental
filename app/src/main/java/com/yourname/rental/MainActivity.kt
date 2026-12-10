@@ -72,15 +72,15 @@ class MainActivity : Activity() {
     private fun setupScreen() {
         val root = box()
         val pin = EditText(this).apply {
-            hint = "Owner PIN (min 4 digits)"; setHintTextColor(Color.GRAY); setTextColor(Color.WHITE)
+            hint = "Owner PIN (min 4 digits)"; setHintTextColor(Color.GRAY); setTextColor(Color.BLACK)
             inputType = InputType.TYPE_CLASS_NUMBER or InputType.TYPE_NUMBER_VARIATION_PASSWORD
         }
         val mins = EditText(this).apply {
-            hint = "Rental minutes"; setHintTextColor(Color.GRAY); setTextColor(Color.WHITE)
+            hint = "Rental minutes"; setHintTextColor(Color.GRAY); setTextColor(Color.BLACK)
             inputType = InputType.TYPE_CLASS_NUMBER
         }
         val code = EditText(this).apply {
-            hint = "Renter lock-screen code (min 4 digits)"; setHintTextColor(Color.GRAY); setTextColor(Color.WHITE)
+            hint = "Renter lock-screen code (min 4 digits)"; setHintTextColor(Color.GRAY); setTextColor(Color.BLACK)
             inputType = InputType.TYPE_CLASS_NUMBER
         }
         root.addView(label("New rental")); root.addView(pin); root.addView(code); root.addView(mins)
@@ -165,7 +165,7 @@ class MainActivity : Activity() {
     private fun pinScreen(title: String, cancelable: Boolean) {
         val root = box()
         val pin = EditText(this).apply {
-            setTextColor(Color.WHITE)
+            setTextColor(Color.BLACK)
             inputType = InputType.TYPE_CLASS_NUMBER or InputType.TYPE_NUMBER_VARIATION_PASSWORD
         }
         root.addView(label(title)); root.addView(pin)
